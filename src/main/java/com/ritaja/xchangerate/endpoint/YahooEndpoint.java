@@ -86,8 +86,8 @@ public class YahooEndpoint extends EndpointFactory {
 			JSONObject field = resources.getJSONObject(i).getJSONObject("resource").getJSONObject("fields");
 			if(field.length() > 0){
 			if (field.has("name") && field.getString("name").equalsIgnoreCase("USD/" + currency.toString())) {
-				rate.put(currency, new BigDecimal(field.getString("price")));
-				return Long.parseLong(field.getString("ts"), 10) * 1000;
+				rate.put(currency, new BigDecimal(field.get("price").toString()));
+				return Long.parseLong(field.get("ts").toString(), 10) * 1000;
 			}
 			}
 		}

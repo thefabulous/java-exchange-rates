@@ -3,7 +3,7 @@ package ritaja.xchangerate;
 import java.math.BigDecimal;
 
 import org.json.JSONException;
-import org.junit.BeforeClass;
+import org.testng.annotations.BeforeClass;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
