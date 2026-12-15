@@ -18,7 +18,14 @@
 		<dependency>
 			<groupId>org.testng</groupId>
 			<artifactId>testng</artifactId>
-			<version>6.9.6</version>
+			<version>7.5.1</version>
+		</dependency>
+		<!-- JUnit annotations used by the tests; TestNG 7 no longer brings JUnit in-->
+		<dependency>
+			<groupId>junit</groupId>
+			<artifactId>junit</artifactId>
+			<version>4.13.2</version>
+			<scope>test</scope>
 		</dependency>
 		<!-- used for backward compatibility, for versions less than java 8-->
 		<dependency>
@@ -30,19 +37,19 @@
 		<dependency>
 			<groupId>org.apache.httpcomponents</groupId>
 			<artifactId>httpclient</artifactId>
-			<version>4.5</version>
+			<version>4.5.13</version>
 		</dependency>
 		<!-- apache HTTP library, optional, you can design your own, refer: HttpService Interface-->
 		<dependency>
 			<groupId>org.apache.httpcomponents</groupId>
 			<artifactId>httpcore</artifactId>
-			<version>4.4.1</version>
+			<version>4.4.13</version>
 		</dependency>
 		<!-- standard JSON format-->
 		<dependency>
 			<groupId>org.json</groupId>
 			<artifactId>json</artifactId>
-			<version>20090211</version>
+			<version>20260719</version>
 		</dependency>
 	</dependencies>
 </project>
